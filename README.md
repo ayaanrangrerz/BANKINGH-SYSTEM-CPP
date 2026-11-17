@@ -1,19 +1,21 @@
 # Banking System (C++)
 
-## Description
-A simple banking system developed using C++ and OOP concepts.
+A console-based C++ exercise demonstrating a simple account class and transaction operations.
 
 ## Features
-- Account Management
-- Deposit Money
-- Withdraw Money
-- Fund Transfer
-- Transaction History
-- Balance Inquiry
+- Deposit and withdraw from a sample account
+- Transfer funds between two in-memory sample accounts
+- View account details and transaction history
 
-## Technologies Used
-- C++
-- OOP (Classes & Objects)
+## Build and run
+Requires a C++ compiler with C++11 support.
 
-## Author
-Ayaan Ali
+```bash
+g++ -std=c++11 BANKING-SYSTEM.cpp -o banking-system
+./banking-system
+```
+
+On Windows, run `banking-system.exe` after compiling.
+
+## Scope
+Account data and transaction history exist only while the program is running. The program uses sample accounts and is an educational demonstration, not banking software.
